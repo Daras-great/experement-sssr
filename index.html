@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>СССР</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="sssr">
+        <header class="qwerty">
+            <h1>СССР</h1>
+        </header>
+        <main class="asd"> 
+            <div class=" maps"></div>
+            <div class="stalin">
+                <div   class="stalin-red"><img src="img/OIP.webp" alt=""></div>
+                <img  src="img/Vladimir_Lenin_in_July_1920_by_Pavel_Zhukov.jpg" alt="">
+                <p> <strong>Владимир Ленин: Архитектор и теоретик</strong>
+                    <br>
+                    Ленин вошел в историю как человек, который превратил утопическую идею социализма в реальную политическую силу.
+                     Его главная роль заключалась в том,
+                      чтобы разрушить старый имперский порядок и заложить фундамент совершенно нового типа государства — диктатуры пролетариата. 
+                      Он был прагматичным фанатиком: когда идеология заходила в тупик, 
+                      он мог резко сменить курс, как это было с введением НЭПа (Новой экономической политики), 
+                      чтобы спасти страну от голода. Ленин создал партийный аппарат, который позже стал единственным органом власти в стране,
+                       и именно при нем началось формирование культа «светлого будущего».</p>
+            </div>       
+            <div class="stalin">
+                 
+                <div  class="stalin-red"></div>
+                 <img src="img/Joseph_Stalin_official_portrait.jpg" alt="">
+                <p> <strong>Иосиф Сталин: Строитель империи и «Железный кулак»</strong>
+                    <br>
+                    Если Ленин создал проект, то Сталин превратил его в монолитную, жесткую и индустриальную сверхдержаву.
+                     Его правление характеризуется полным подчинением личности государству.
+                      Он провел насильственную коллективизацию и форсированную индустриализацию, 
+                      превратив аграрную страну в промышленного гиганта ценой колоссальных человеческих жертв и репрессий.
+                       Сталин выстроил систему абсолютного страха и централизованного управления,
+                        которая позволила СССР победить в Великой Отечественной войне и стать ядерной державой, 
+                        но при этом зацементировала общество, лишив его инициативы.</p>
+                <!-- <img src="img/Joseph_Stalin_official_portrait.jpg" alt=""> -->
+            </div>
+            <div class="stalin">
+                 <div class="stalin-red"></div>
+                <img src="img/1956_Press_Photo_Communist_Party_Secretary_Nikita_S._Khrushchev_in_Moscow_(cropped).jpg" alt="">
+                
+                <p><strong>Никита Хрущев: Реформатор и эпоха «Оттепели»</strong>
+                    <br>
+                    Хрущев стал первым, кто решился пошатнуть сталинский фундамент.
+                     Его ключевое достижение — развенчание культа личности Сталина,
+                      что привело к политической «оттепели», 
+                      освобождению миллионов заключенных из лагерей и некоторому ослаблению цензуры.
+                       В экономике он пытался развернуть систему лицом к человеку:
+                        началось массовое строительство жилья (знаменитые «хрущевки») и освоение космоса (полет Гагарина).
+                         Однако его правление было импульсивным и противоречивым — от Карибского кризиса, поставившего мир на грань ядерной войны,
+                          до неудачных сельскохозяйственных экспериментов вроде «кукурузной лихорадки».</p>
+            </div>
+            <div class="stalin">
+                <div class="stalin-red"></div>
+                <img src="img/OIP (1).webp" alt="">
+
+                <p><strong>Mao Zedong: The Father of Modern China</strong> Mao adapted Marxism to fit Chinese realities by shifting the focus from the urban working class to the rural peasantry. 
+                    He unified a fragmented China after decades of civil war and foreign occupation. However,
+                     his radical campaigns—specifically the "Great Leap Forward" and the "Cultural Revolution"—resulted in immense economic chaos and human tragedy.
+                      Despite his destructive methods,
+                       Mao established China as a major independent player on the global stage and created the ideological foundation that still underpins the People’s Republic of China today.
+                    </p>
+            </div>
+        </main>
+        <script>
+    // Находим все элементы с классом .stalin-red
+    const redBoxes = document.querySelectorAll('.stalin-red');
+
+    // Перебираем их и каждому добавляем событие клика
+    redBoxes.forEach(box => {
+        box.addEventListener('click', function() {
+            // При клике добавляем/удаляем класс active
+            this.classList.toggle('active');
+        });
+    });
+</script>
+        <footer class="buttom"> <p class="buttom-text "></p> </footer>
+    </div>
+    
+
+
+     <div class="sssr-phone">
+        <!-- <input type="checkbox" id="menu-toggle"> -->
+        <label class="menu-btn"  for="menu-toggle"><span></span></label>
+        <header class="qwerty-phone">
+            <h1>СССР</h1>
+        </header>
+        <main class="asd-mobile"> 
+            <div class="stalin-mobile">
+                <div class="stalin-red-mobile"></div>
+            </div>
+            <div class="stalin-mobile"></div>
+            <div class="stalin-mobile"></div>
+        </main>
+        <footer class="top-phone"> 
+
+        </footer>
+    </div>
+</body>
+</html>
